@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "fpl-mcp"
+name = "iflow-mcp_rishijatia-fantasy-pl-mcp"
 version = "0.1.6"
 description = "An MCP server for Fantasy Premier League data"
 readme = "README.md"
